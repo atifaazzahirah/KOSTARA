@@ -1,0 +1,223 @@
+/* =================================
+   SIDEBAR KOSTARA
+================================= */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+
+  width: 260px;
+  min-width: 260px;
+  height: 100vh;
+
+  background: #102b4e;
+  color: white;
+  padding: 25px 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 1000;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 8px 30px;
+}
+
+.brand-symbol {
+  width: 50px;
+  height: 43px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+}
+
+.sidebar-brand strong {
+  display: block;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.sidebar-brand span {
+  display: block;
+  margin-top: 4px;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  color: #a9bbd0;
+}
+
+.menu-heading {
+  color: #8fa6c0;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin: 10px 10px 13px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.menu-link {
+  width: 100%;
+  min-height: 45px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 0 13px;
+
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #c2d0df;
+
+  text-align: left;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.menu-link span {
+  width: 22px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.menu-link:hover {
+  background: #1d426b;
+  color: white;
+}
+
+.menu-link.active {
+  background: #16b8c9;
+  color: white;
+  font-weight: bold;
+}
+
+.telegram-card {
+  margin-top: auto;
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #193c63;
+  border: 1px solid #315477;
+  border-radius: 10px;
+}
+
+.telegram-card strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.telegram-card i {
+  width: 8px;
+  height: 8px;
+  background: #20d49a;
+  border-radius: 50%;
+}
+
+.telegram-card p {
+  margin: 9px 0 0;
+  color: #b6c7d9;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.sidebar-admin {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 5px;
+  border-top: 1px solid #315071;
+}
+
+.admin-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #d9eaf7;
+  color: #102b4e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.sidebar-admin strong {
+  display: block;
+  font-size: 11px;
+}
+
+.sidebar-admin span {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  color: #a9bbd0;
+}
+
+.logout-button {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #45617e;
+  border-radius: 7px;
+  background: transparent;
+  color: #d4e0ec;
+  text-align: left;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background: #1d426b;
+}
+
+/* =================================
+   RESPONSIVE SIDEBAR
+================================= */
+
+@media (max-width: 800px) {
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    position: relative;
+    top: auto;
+    left: auto;
+    bottom: auto;
+
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: auto;
+
+    overflow: visible;
+  }
+
+  .sidebar-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .telegram-card {
+    margin-top: 20px;
+  }
+}

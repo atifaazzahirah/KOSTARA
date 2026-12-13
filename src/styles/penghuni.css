@@ -1,0 +1,740 @@
+
+.penghuni-page {
+  width: 100%;
+  min-width: 0;
+  padding: 30px 35px;
+  box-sizing: border-box;
+  color: #263445;
+}
+
+.penghuni-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.penghuni-heading h2 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.penghuni-heading p {
+  margin: 0;
+  color: #8290a2;
+  font-size: 14px;
+}
+
+.btn-tambah-penghuni {
+  background: #102b4e;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-tambah-penghuni:hover,
+.btn-simpan-penghuni:hover {
+  background: #1d426b;
+}
+
+/* =====================================
+   STATISTIK
+===================================== */
+
+.penghuni-statistik {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 25px;
+}
+
+.penghuni-stat-card {
+  background: white;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  box-shadow: 0 2px 8px rgba(30, 50, 80, 0.03);
+}
+
+.penghuni-stat-card span {
+  font-size: 13px;
+  color: #78869a;
+}
+
+.penghuni-stat-card strong {
+  font-size: 28px;
+  color: #243449;
+}
+
+.penghuni-stat-card small {
+  color: #9aa5b3;
+  font-size: 12px;
+}
+
+/* =====================================
+   PANEL DATA
+===================================== */
+
+.penghuni-panel {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e8edf3;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(30, 55, 80, .035);
+}
+
+/* =====================================
+   PENCARIAN DAN FILTER
+===================================== */
+
+.penghuni-toolbar {
+  display: grid;
+  grid-template-columns: 1fr 190px 170px;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.penghuni-toolbar input,
+.penghuni-toolbar select {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 13px;
+  border: 1px solid #dfe5ed;
+  border-radius: 8px;
+  background: white;
+  color: #344256;
+  outline: none;
+  font-size: 13px;
+}
+
+.penghuni-toolbar input:focus,
+.penghuni-toolbar select:focus {
+  border-color: #3b82f6;
+}
+
+/* =====================================
+   TABEL PENGHUNI
+===================================== */
+
+.penghuni-tabel-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.penghuni-tabel {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.penghuni-tabel th {
+  padding: 14px 12px;
+  background: #f8fafc;
+  color: #718096;
+  font-size: 12px;
+  font-weight: 600;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.penghuni-tabel td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #edf0f4;
+  color: #536174;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.penghuni-tabel td strong {
+  color: #263445;
+}
+
+.penghuni-kosong {
+  text-align: center;
+  padding: 35px !important;
+  color: #94a0af !important;
+}
+
+/* =====================================
+   STATUS PENGHUNI DAN TELEGRAM
+===================================== */
+
+.status-penghuni,
+.telegram-terhubung,
+.telegram-belum {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-penghuni.aktif,
+.telegram-terhubung {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.status-penghuni.tidak-aktif,
+.telegram-belum {
+  color: #64748b;
+  background: #f1f5f9;
+}
+
+/* =====================================
+   TOMBOL EDIT DAN HAPUS
+===================================== */
+
+.aksi-penghuni {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.btn-edit-penghuni {
+  padding: 8px 13px;
+  border: 1px solid #dbe5f0;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #2458a6;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-edit-penghuni:hover {
+  background: #dbeafe;
+  border-color: #93c5fd;
+}
+
+.btn-hapus-penghuni {
+  padding: 8px 13px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-hapus-penghuni:hover {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: white;
+}
+
+.btn-edit-penghuni:disabled,
+.btn-hapus-penghuni:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.penghuni-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  color: #8995a5;
+  font-size: 12px;
+}
+
+.penghuni-footer button {
+  padding: 9px 13px;
+  border: 1px solid #dfe5ed;
+  border-radius: 8px;
+  background: white;
+  color: #475569;
+  cursor: pointer;
+}
+
+.penghuni-footer button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   PESAN ERROR
+===================================== */
+
+.penghuni-error,
+.penghuni-form-error {
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+.penghuni-error button {
+  margin-left: 12px;
+  cursor: pointer;
+}
+
+/* =====================================
+   MODAL
+===================================== */
+
+.penghuni-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.penghuni-modal {
+  background: white;
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.18);
+}
+
+.penghuni-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.penghuni-modal-heading h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.penghuni-modal-heading p {
+  margin: 0;
+  color: #8793a3;
+  font-size: 13px;
+}
+
+.penghuni-modal-heading > button {
+  border: none;
+  background: #f1f5f9;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.penghuni-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.penghuni-modal form label {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.penghuni-modal form input,
+.penghuni-modal form select,
+.penghuni-modal form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #dce3eb;
+  border-radius: 8px;
+  outline: none;
+  font: inherit;
+  font-size: 13px;
+  background: white;
+}
+
+.penghuni-modal form input:focus,
+.penghuni-modal form select:focus,
+.penghuni-modal form textarea:focus {
+  border-color: #3b82f6;
+}
+
+/* =====================================
+   TOMBOL MODAL
+===================================== */
+
+.penghuni-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.btn-batal-penghuni,
+.btn-simpan-penghuni {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-batal-penghuni {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.btn-simpan-penghuni {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-batal-penghuni:disabled,
+.btn-simpan-penghuni:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+
+   .penghuni-page {
+    padding: 24px 20px;
+  }
+
+  .penghuni-statistik {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .penghuni-toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .penghuni-toolbar input {
+    grid-column: 1 / -1;
+  }
+
+}
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+  .penghuni-page {
+    padding: 18px 15px;
+  }
+
+  .penghuni-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .penghuni-statistik {
+    gap: 10px;
+  }
+
+  .penghuni-stat-card {
+    padding: 14px;
+  }
+
+  .penghuni-stat-card strong {
+    font-size: 23px;
+  }
+
+  .penghuni-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .penghuni-toolbar input {
+    grid-column: auto;
+  }
+
+  .penghuni-panel {
+    padding: 12px;
+  }
+
+  .penghuni-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .penghuni-modal {
+    padding: 18px;
+  }
+
+  .aksi-penghuni {
+    gap: 6px;
+  }
+
+  .btn-edit-penghuni,
+  .btn-hapus-penghuni {
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+
+  .penghuni-statistik {
+    grid-template-columns: 1fr;
+  }
+
+}
+/* PERBAIKAN TOMBOL AKSI PENGHUNI */
+
+.penghuni-tabel .aksi-penghuni {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.penghuni-tabel .btn-edit-penghuni {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 13px;
+  border: 1px solid #dbe5f0;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #2458a6;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.penghuni-tabel .btn-edit-penghuni:hover {
+  background: #dbeafe;
+}
+
+.penghuni-tabel .btn-hapus-penghuni {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 13px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.penghuni-tabel .btn-hapus-penghuni:hover {
+  background: #dc2626;
+  color: white;
+}
+
+.penghuni-tabel button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+/* FIX FINAL TOMBOL AKSI PENGHUNI */
+
+.penghuni-tabel td .aksi-penghuni {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  white-space: nowrap;
+}
+
+.penghuni-tabel td button.btn-edit-penghuni {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 13px !important;
+  border: 1px solid #dbe5f0 !important;
+  border-radius: 8px !important;
+  background: #eff6ff !important;
+  color: #2458a6 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+}
+
+.penghuni-tabel td button.btn-edit-penghuni:hover {
+  background: #dbeafe !important;
+}
+
+.penghuni-tabel td button.btn-hapus-penghuni {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 13px !important;
+  border: 1px solid #fecaca !important;
+  border-radius: 8px !important;
+  background: #fef2f2 !important;
+  color: #dc2626 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+}
+
+.penghuni-tabel td button.btn-hapus-penghuni:hover {
+  background: #dc2626 !important;
+  color: white !important;
+}
+
+
+.penghuni-tabel-wrapper {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.penghuni-tabel {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.penghuni-tabel th,
+.penghuni-tabel td {
+  padding: 14px 10px;
+}
+
+.penghuni-tabel td:first-child {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-width: 220px;
+}
+
+
+.aksi-penghuni {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: nowrap;
+  min-width: 280px;
+}
+
+.aksi-penghuni button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hubungkan Telegram */
+.btn-hubungkan-telegram {
+  min-width: 160px;
+  color: #087f5b;
+  background: #e8f7f1;
+  border: 1px solid #b7e4d3;
+}
+
+.btn-hubungkan-telegram:hover:not(:disabled) {
+  background: #d1f0e4;
+  border-color: #79c9aa;
+}
+
+.btn-hubungkan-telegram:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Edit */
+.aksi-penghuni .btn-edit {
+  min-width: 94px;
+  color: #2458a6;
+  background: #eff6ff;
+  border: 1px solid #d3e3fa;
+}
+
+.aksi-penghuni .btn-edit:hover {
+  background: #dcecff;
+}
+
+/* Hapus */
+.aksi-penghuni .btn-hapus {
+  min-width: 92px;
+  color: #dc2626;
+  background: #fff1f1;
+  border: 1px solid #ffcaca;
+}
+
+.aksi-penghuni .btn-hapus:hover {
+  background: #ffe1e1;
+}
+
+@media (max-width: 600px) {
+  .aksi-penghuni {
+    justify-content: flex-start;
+    gap: 7px;
+    min-width: 0;
+  }
+
+  .aksi-penghuni button {
+    height: 40px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .btn-hubungkan-telegram {
+    min-width: 135px;
+  }
+
+  .aksi-penghuni .btn-edit,
+  .aksi-penghuni .btn-hapus {
+    min-width: 70px;
+  }
+}
+
+.penghuni-footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.penghuni-footer-actions button {
+  padding: 9px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  color: #374151;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.penghuni-footer-actions button:hover {
+  background: #f3f4f6;
+}
+
+.btn-hubungkan-telegram:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

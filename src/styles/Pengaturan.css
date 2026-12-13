@@ -1,0 +1,588 @@
+
+/* =========================================
+   KOSTARA - PENGATURAN MODERN
+========================================= */
+
+.pengaturan-container {
+  width: 100%;
+  min-width: 0;
+  padding: 28px 30px;
+  box-sizing: border-box;
+  color: #1e293b;
+}
+
+.pengaturan-container * {
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.pengaturan-header {
+  margin-bottom: 23px;
+}
+
+.pengaturan-eyebrow {
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.pengaturan-header h1 {
+  margin: 6px 0;
+  color: #142b49;
+  font-size: 26px;
+  font-weight: 750;
+}
+
+.pengaturan-header p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* TAB MENU HORIZONTAL */
+
+.pengaturan-tabs {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 9px;
+  margin-bottom: 20px;
+  background: #fff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, .03);
+  overflow-x: auto;
+}
+
+.pengaturan-tabs button {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #64748b;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.pengaturan-tabs button span {
+  font-size: 16px;
+}
+
+.pengaturan-tabs button:hover {
+  background: #f1f6fd;
+  color: #2563eb;
+}
+
+.pengaturan-tabs button.aktif {
+  background: #244783;
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(36, 71, 131, .18);
+}
+
+/* LAYOUT UTAMA */
+
+.pengaturan-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(270px, .95fr);
+  gap: 18px;
+  align-items: start;
+}
+
+/* KARTU KONTEN */
+
+.pengaturan-content {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e8edf4;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, .03);
+}
+
+.pengaturan-content-header {
+  padding: 21px 24px;
+  border-bottom: 1px solid #edf1f6;
+}
+
+.pengaturan-breadcrumb {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.pengaturan-content-header h2 {
+  margin: 7px 0 0;
+  color: #142b49;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.pengaturan-form {
+  min-height: 260px;
+  padding: 24px;
+}
+
+/* JUDUL SECTION */
+
+.pengaturan-section-title {
+  margin-bottom: 23px;
+}
+
+.pengaturan-section-title h3 {
+  margin: 0 0 7px;
+  color: #172b49;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.pengaturan-section-title p {
+  margin: 0;
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* GRID FORM */
+
+.pengaturan-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 19px;
+}
+
+/* INPUT FIELD */
+
+.pengaturan-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  margin-bottom: 19px;
+}
+
+.pengaturan-field label {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.pengaturan-field input,
+.pengaturan-field select,
+.pengaturan-field textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 13px;
+  border: 1px solid #dce4ee;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #334155;
+  font-family: inherit;
+  font-size: 12px;
+  transition: .2s;
+}
+
+.pengaturan-field input::placeholder,
+.pengaturan-field textarea::placeholder {
+  color: #a0aec0;
+}
+
+.pengaturan-field input:hover,
+.pengaturan-field select:hover,
+.pengaturan-field textarea:hover {
+  border-color: #b8c8dd;
+}
+
+.pengaturan-field input:focus,
+.pengaturan-field select:focus,
+.pengaturan-field textarea:focus {
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(49, 130, 206, .1);
+}
+
+.pengaturan-field input:disabled {
+  background: #f5f7fa;
+  color: #718096;
+  cursor: not-allowed;
+}
+
+.pengaturan-field textarea {
+  resize: vertical;
+  min-height: 85px;
+}
+
+/* INFO */
+
+.pengaturan-info {
+  margin-top: 15px;
+  padding: 13px 15px;
+  border: 1px solid #edf1f6;
+  border-radius: 8px;
+  background: #f5f8fc;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* BACKUP CARD */
+
+.pengaturan-backup-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 19px;
+  border: 1px solid #e4eaf2;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.pengaturan-backup-icon {
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #eff6ff;
+  font-size: 26px;
+}
+
+.pengaturan-backup-card strong {
+  color: #1e293b;
+  font-size: 13px;
+}
+
+.pengaturan-backup-card p {
+  margin: 5px 0 0;
+  color: #718096;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.pengaturan-backup-actions {
+  display: flex;
+  margin-top: 17px;
+}
+
+/* TOMBOL SIMPAN */
+
+.pengaturan-save {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #244783;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.pengaturan-save:hover:not(:disabled) {
+  background: #193969;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(36, 71, 131, .2);
+}
+
+.pengaturan-save:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.pengaturan-save:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+
+/* FOOTER */
+
+.pengaturan-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 17px 24px;
+  border-top: 1px solid #edf1f6;
+}
+
+/* PESAN SUKSES DAN ERROR */
+
+.pengaturan-success {
+  margin: 0 24px 19px;
+  padding: 12px 15px;
+  border: 1px solid #c9f0dc;
+  border-radius: 8px;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* LOADING */
+
+.pengaturan-loading {
+  padding: 25px 5px;
+  color: #718096;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* =========================================
+   PANEL KANAN
+========================================= */
+
+.pengaturan-right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 0;
+}
+
+/* KARTU PROFIL ADMIN */
+
+.pengaturan-profile-card {
+  padding: 21px 18px 0;
+  overflow: hidden;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e8edf4;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, .03);
+}
+
+.pengaturan-avatar {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 10px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #244783;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.pengaturan-profile-card h3 {
+  margin: 0 0 5px;
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pengaturan-profile-card > p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.pengaturan-role {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 11px;
+  border: 1px solid #dce9fa;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #315d99;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* RINGKASAN KOS */
+
+.pengaturan-profile-details {
+  margin: 18px -18px 0;
+  padding: 14px 18px;
+  border-top: 1px solid #edf1f6;
+  text-align: left;
+}
+
+.pengaturan-profile-details > div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+}
+
+.pengaturan-profile-details span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.pengaturan-profile-details strong {
+  max-width: 60%;
+  color: #334155;
+  font-size: 11px;
+  font-weight: 650;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* KARTU DATABASE */
+
+.pengaturan-database-card {
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #e8edf4;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, .03);
+}
+
+.pengaturan-database-card h3 {
+  margin: 0 0 7px;
+  color: #1e293b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pengaturan-database-card > p {
+  margin: 0 0 14px;
+  color: #94a3b8;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.pengaturan-database-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.pengaturan-database-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 11px;
+  border: 1px solid #edf1f6;
+  border-radius: 8px;
+  background: #fbfcfe;
+}
+
+.pengaturan-database-item strong {
+  color: #475569;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.pengaturan-database-item span {
+  color: #94a3b8;
+  font-size: 9px;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .pengaturan-container {
+    padding: 23px;
+  }
+
+  .pengaturan-main-grid {
+    grid-template-columns: minmax(0, 1.5fr) minmax(245px, .9fr);
+    gap: 14px;
+  }
+}
+
+@media (max-width: 850px) {
+  .pengaturan-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pengaturan-right {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .pengaturan-container {
+    padding: 18px 13px;
+  }
+
+  .pengaturan-header h1 {
+    font-size: 23px;
+  }
+
+  .pengaturan-header p {
+    font-size: 11px;
+  }
+
+  .pengaturan-tabs {
+    padding: 7px;
+    margin-bottom: 14px;
+  }
+
+  .pengaturan-tabs button {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .pengaturan-content-header {
+    padding: 17px;
+  }
+
+  .pengaturan-content-header h2 {
+    font-size: 18px;
+  }
+
+  .pengaturan-form {
+    padding: 18px 16px;
+  }
+
+  .pengaturan-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .pengaturan-right {
+    grid-template-columns: 1fr;
+  }
+
+  .pengaturan-backup-card {
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .pengaturan-backup-actions {
+    width: 100%;
+  }
+
+  .pengaturan-backup-actions .pengaturan-save {
+    width: 100%;
+  }
+
+  .pengaturan-footer {
+    padding: 14px 16px;
+  }
+
+  .pengaturan-footer .pengaturan-save {
+    width: 100%;
+  }
+
+  .pengaturan-success {
+    margin: 0 16px 16px;
+  }
+}

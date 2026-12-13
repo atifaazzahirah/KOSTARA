@@ -1,0 +1,641 @@
+/* =================================
+   DASHBOARD KOSTARA
+================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f7fb;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #26354a;
+}
+
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+  width: calc(100% - 260px);
+  margin-left: 260px;
+  min-height: 100vh;
+}
+
+/* =================================
+   TOPBAR
+================================= */
+
+.topbar {
+  min-height: 76px;
+  padding: 15px 32px;
+  background: white;
+  border-bottom: 1px solid #e7edf3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.topbar > div:first-child span {
+  display: block;
+  margin-bottom: 5px;
+  color: #8493a5;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+}
+
+.topbar > div:first-child strong {
+  font-size: 17px;
+  color: #1b304b;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.local-status {
+  color: #159c79;
+  font-size: 11px;
+}
+
+.notification-icon {
+  color: #52667e;
+  font-size: 21px;
+}
+
+.top-admin {
+  color: #334860;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* =================================
+   KONTEN DASHBOARD
+================================= */
+
+.dashboard-content {
+  width: 100%;
+  padding: 30px;
+}
+
+.dashboard-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.dashboard-page-heading span {
+  color: #8999aa;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.dashboard-page-heading h1 {
+  margin: 7px 0;
+  font-size: 25px;
+  color: #1b304b;
+}
+
+.dashboard-page-heading p {
+  margin: 0;
+  color: #8291a3;
+  font-size: 12px;
+}
+
+.refresh-dashboard {
+  padding: 11px 16px;
+  border: 1px solid #dce6f0;
+  border-radius: 8px;
+  background: white;
+  color: #294c7c;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.refresh-dashboard:hover {
+  background: #edf5ff;
+}
+
+.dashboard-warning {
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border: 1px solid #f3d59c;
+  border-radius: 8px;
+  background: #fff8e9;
+  color: #946314;
+  font-size: 12px;
+}
+
+/* =================================
+   STATISTIK
+================================= */
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  min-height: 115px;
+  padding: 20px;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 3px 12px rgba(30, 55, 80, .035);
+}
+
+.stat-icon {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #e7f8fa;
+  color: #12a9b9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.stat-card strong {
+  display: block;
+  color: #1b304b;
+  font-size: 27px;
+}
+
+.stat-card span {
+  display: block;
+  margin-top: 5px;
+  color: #8593a4;
+  font-size: 11px;
+}
+
+/* =================================
+   GRID
+================================= */
+
+.dashboard-grid {
+  display: grid;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.dashboard-grid-top {
+  grid-template-columns: minmax(0, 1.8fr) minmax(270px, .9fr);
+}
+
+.dashboard-grid-bottom {
+  grid-template-columns: minmax(0, 1.8fr) minmax(270px, .9fr);
+}
+
+.information-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #e8edf3;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 3px 12px rgba(30, 55, 80, .035);
+}
+
+.card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.card-heading h3 {
+  margin: 0;
+  color: #263b54;
+  font-size: 14px;
+}
+
+.card-heading p {
+  margin: 6px 0 0;
+  color: #8996a6;
+  font-size: 11px;
+}
+
+/* =================================
+   GRAFIK PEMASUKAN
+================================= */
+
+.chart-card {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 300px;
+  overflow: hidden;
+}
+
+.chart-area {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  height: 180px;
+  gap: 10px;
+  margin-top: 12px;
+  overflow: hidden;
+}
+
+.chart-labels {
+  display: flex;
+  flex: 0 0 105px;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5px 0 20px;
+  color: #8b98a8;
+  font-size: 9px;
+}
+
+.income-chart {
+  display: block;
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  max-width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.chart-months {
+  display: flex;
+  justify-content: space-around;
+  margin-left: 35px;
+  color: #8b98a8;
+  font-size: 10px;
+}
+
+/* =================================
+   STATUS PEMBAYARAN
+================================= */
+
+.payment-status-card {
+  min-height: 300px;
+}
+
+.payment-donut {
+  width: 155px;
+  height: 155px;
+  margin: 25px auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.donut-center {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.donut-center strong {
+  color: #1b304b;
+  font-size: 24px;
+}
+
+.donut-center span {
+  margin-top: 4px;
+  color: #8996a6;
+  font-size: 9px;
+}
+
+.payment-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.payment-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #65758a;
+  font-size: 11px;
+}
+
+.payment-legend b {
+  margin-left: auto;
+  color: #344b68;
+}
+
+.payment-legend i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.legend-lunas {
+  background: #233f70;
+}
+
+.legend-belum {
+  background: #f5aa3e;
+}
+
+/* =================================
+   TABEL PEMBAYARAN
+================================= */
+
+.table-card {
+  overflow: hidden;
+}
+
+.dashboard-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.dashboard-table th {
+  padding: 13px 10px;
+  background: #f5f7fa;
+  color: #8593a4;
+  text-align: left;
+  font-size: 9px;
+  letter-spacing: .4px;
+}
+
+.dashboard-table td {
+  padding: 17px 10px;
+  border-bottom: 1px solid #edf1f5;
+  color: #4e6075;
+  font-size: 11px;
+}
+
+.dashboard-table td strong {
+  color: #243a55;
+}
+
+.table-empty {
+  padding: 25px 10px !important;
+  color: #94a1af !important;
+  text-align: center;
+  font-size: 12px !important;
+}
+
+/* =================================
+   JATUH TEMPO
+================================= */
+
+.due-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.due-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.due-item:last-child {
+  border-bottom: none;
+}
+
+.due-icon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #fff0f2;
+  color: #e56c83;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.due-description {
+  min-width: 0;
+  flex: 1;
+}
+
+.due-description strong,
+.due-description span,
+.due-description small {
+  display: block;
+}
+
+.due-description strong {
+  color: #34475e;
+  font-size: 11px;
+}
+
+.due-description span,
+.due-description small {
+  margin-top: 4px;
+  color: #8c9aaa;
+  font-size: 10px;
+}
+
+.due-amount {
+  text-align: right;
+}
+
+.due-amount strong {
+  display: block;
+  color: #d85b6f;
+  font-size: 10px;
+}
+
+.due-amount span {
+  display: block;
+  margin-top: 5px;
+  color: #d85b6f;
+  font-size: 9px;
+}
+
+/* =================================
+   AKTIVITAS
+================================= */
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.activity-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.activity-dot {
+  color: #22b9a1;
+  font-size: 13px;
+}
+
+.activity-item strong {
+  color: #34475e;
+  font-size: 11px;
+}
+
+.activity-item p {
+  margin: 5px 0;
+  color: #7e8da0;
+  font-size: 11px;
+}
+
+.activity-item small {
+  color: #9aa6b3;
+  font-size: 9px;
+}
+
+/* =================================
+   INFORMASI DAN INTEGRASI
+================================= */
+
+.dashboard-side-information {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.information-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf1f5;
+  font-size: 11px;
+}
+
+.information-item:last-child {
+  border-bottom: none;
+}
+
+.information-item span {
+  color: #8492a3;
+}
+
+.information-item strong {
+  color: #263b54;
+  text-align: right;
+}
+
+.integration-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf1f5;
+  font-size: 11px;
+}
+
+.integration-item:last-child {
+  border-bottom: none;
+}
+
+.integration-item span {
+  color: #60738a;
+}
+
+.integration-active {
+  color: #159c79;
+  font-size: 10px;
+}
+
+.integration-pending {
+  color: #d18b2b;
+  font-size: 10px;
+}
+
+/* =================================
+   RESPONSIVE DASHBOARD
+================================= */
+
+@media (max-width: 1200px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-grid-top,
+  .dashboard-grid-bottom {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .dashboard-main {
+    width: calc(100% - 220px);
+    margin-left: 220px;
+  }
+
+  .topbar {
+    padding: 15px 20px;
+  }
+
+  .topbar-right {
+    gap: 10px;
+  }
+
+  .dashboard-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .dashboard-main {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-content {
+    padding: 15px;
+  }
+
+  .dashboard-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-card {
+    overflow: hidden;
+  }
+
+  .chart-labels {
+    font-size: 8px;
+  }
+}

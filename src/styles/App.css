@@ -1,0 +1,310 @@
+
+/* ==========================================
+   KOSTARA - LOGIN PAGE
+   ========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fb;
+  color: #26354a;
+}
+
+/* ==========================================
+   HALAMAN LOGIN
+   ========================================== */
+
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  background: #f8fafc;
+}
+
+.login-right {
+  width: 100%;
+  min-height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* ==========================================
+   KARTU LOGIN
+   ========================================== */
+
+.login-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 42px 38px;
+  border: 1px solid #e7eaf0;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(20, 35, 65, 0.06);
+}
+
+/* LABEL ADMIN */
+
+.admin-label {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 20px;
+  background: #edf4ff;
+  color: #294b80;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+}
+
+/* JUDUL LOGIN */
+
+.login-heading {
+  margin-top: 28px;
+  margin-bottom: 30px;
+}
+
+.login-heading h2 {
+  margin-bottom: 12px;
+  color: #111827;
+  font-size: 30px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.login-heading p {
+  color: #818894;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   FORM LOGIN
+   ========================================== */
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 9px;
+  margin-top: 0;
+}
+
+.login-card form label {
+  display: block;
+  width: 100%;
+  margin-top: 9px;
+  margin-bottom: 3px;
+  color: #26354a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.login-card form input {
+  display: block;
+  width: 100%;
+  height: 49px;
+  padding: 0 15px;
+  border: 1px solid #dce3ed;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #26354a;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-card form input:focus {
+  border-color: #294d83;
+  box-shadow: 0 0 0 3px rgba(41, 77, 131, 0.10);
+}
+
+.login-card form input::placeholder {
+  color: #9aa6b5;
+}
+
+/* ==========================================
+   TOMBOL LOGIN
+   ========================================== */
+
+.login-button {
+  display: block;
+  width: 100%;
+  height: 55px;
+  margin-top: 17px;
+  border: none;
+  border-radius: 12px;
+  background: #294d83;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 7px 15px rgba(36, 71, 129, 0.16);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.login-button:hover {
+  background: #193866;
+  transform: translateY(-1px);
+}
+
+.login-button:active {
+  transform: translateY(0);
+}
+
+.login-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ==========================================
+   PESAN ERROR
+   ========================================== */
+
+.login-card .pesan-form {
+  width: 100%;
+  margin: 7px 0;
+  padding: 11px 13px;
+  border: 1px solid #f3c5c5;
+  border-radius: 8px;
+  background: #fff2f2;
+  color: #dc3545;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+.right-footer {
+  width: 100%;
+  max-width: 520px;
+  margin-top: 25px;
+  color: #9aa3af;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* ==========================================
+   RESPONSIVE TABLET
+   ========================================== */
+
+@media (max-width: 768px) {
+  .login-page {
+    padding: 20px;
+  }
+
+  .login-right {
+    min-height: calc(100vh - 40px);
+    padding: 15px;
+  }
+
+  .login-card {
+    max-width: 480px;
+    padding: 35px 30px;
+  }
+
+  .login-heading h2 {
+    font-size: 27px;
+  }
+}
+
+/* ==========================================
+   RESPONSIVE MOBILE
+   ========================================== */
+
+@media (max-width: 480px) {
+  .login-page {
+    padding: 15px;
+  }
+
+  .login-right {
+    padding: 5px;
+  }
+
+  .login-card {
+    padding: 30px 22px;
+    border-radius: 17px;
+  }
+
+  .admin-label {
+    font-size: 11px;
+  }
+
+  .login-heading {
+    margin-top: 23px;
+    margin-bottom: 23px;
+  }
+
+  .login-heading h2 {
+    font-size: 24px;
+  }
+
+  .login-heading p {
+    font-size: 13px;
+  }
+
+  .login-card form input {
+    height: 46px;
+    font-size: 13px;
+  }
+
+  .login-button {
+    height: 50px;
+    font-size: 14px;
+  }
+
+  .right-footer {
+    font-size: 11px;
+  }
+}
+
+
+.lupa-password-link {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  color: #073763;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.lupa-password-link:hover {
+  color: #073763;
+  text-decoration: underline;
+}
+
+.lupa-password-link:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pesan-form.pesan-success {
+  background-color: #ecfdf5;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+.pesan-form:not(.pesan-success) {
+  color: #dc2626;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+}
